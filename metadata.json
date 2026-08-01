@@ -1,0 +1,8 @@
+{
+  "name": "Remix MaeJoyStory - Color Books 50",
+  "description": "ระบบดาวน์โหลดไฟล์ PDF ตัวอย่างและใบงานระบายสี/แบบเรียนสำหรับลูกค้า",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
